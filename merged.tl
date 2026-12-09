@@ -1,5 +1,5 @@
 // Merged TL schema — layer 237
-// Generated: 2026-12-08 10:26:16 UTC
+// Generated: 2026-12-09 10:32:38 UTC
 // Sources:
 //   tdlib:    https://raw.githubusercontent.com/tdlib/td/refs/heads/master/td/generate/scheme/telegram_api.tl
 //   tdesktop: https://raw.githubusercontent.com/telegramdesktop/tdesktop/refs/heads/dev/Telegram/SourceFiles/mtproto/scheme/api.tl
